@@ -1,1 +1,1 @@
-# movies-recommedation
+# movie-recommendation-system
